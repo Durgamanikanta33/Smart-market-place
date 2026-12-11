@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101827" />
+  <title>MarketLens | Smart Marketplace Analytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#">
+    <span class="brand-mark">S</span>
+    <span>
+        Smart Marketplace
+        <span class="brand-light">Search</span>
+        <small>AND REAL-TIME ANALYTICS SYSTEM</small>
+    </span>
+</a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav">
+        <button class="nav-link active" data-page="overview"><span>◫</span> Overview</button>
+        <button class="nav-link" data-page="catalogue"><span>▦</span> Product catalogue</button>
+        <button class="nav-link" data-page="search"><span>⌕</span> Search lab <em>LIVE</em></button>
+        <button class="nav-link" data-page="analytics"><span>▥</span> Analytics</button>
+        <button class="nav-link" data-page="models"><span>⌘</span> Cost models</button>
+        <button class="nav-link" data-page="module2"><span>▧</span> Advanced structures <em>NEW</em></button>
+        <button class="nav-link" data-page="module3"><span>◉</span> Probabilistic lab <em>NEW</em></button>
+        <button class="nav-link" data-page="repro"><span>◷</span> Reproducibility</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="course-card"><div class="course-icon">✦</div><b>Module 01</b><span>Algorithm Engineering</span><small>Session 01 · CO1</small></div>
+        <div class="profile"><div class="avatar">ST</div><div><b>Student workspace</b><small>Project environment</small></div><span class="more">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div><div class="eyebrow" id="workspace-eyebrow">PROJECT WORKSPACE / MODULES 01–03</div><h1 id="page-title">Overview</h1></div>
+        <div class="top-actions"><span class="status-dot"></span><span class="status-text">Local demo data</span><button class="icon-btn" title="Notifications">♧</button><div class="top-avatar">ST</div></div>
+      </header>
+
+      <section class="page active" id="page-overview">
+        <div class="hero">
+          <div><div class="hero-tag"><span></span> SESSION 01 · COMPUTATIONAL MODELS</div><h2>Search smarter.<br><span>Understand the cost.</span></h2><p>Explore how catalogue search behaves as data grows — from a simple linear scan to hardware-aware cost models.</p><button class="primary-btn" data-go="search">Open search lab <span>↗</span></button></div>
+          <div class="hero-art"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="hero-grid"></div><div class="floating-card"><span class="mini-icon">⌕</span><div><b>Search benchmark</b><small>20 → 2,000 records</small></div><strong>RUN</strong></div><div class="hero-stat"><small>BASELINE ALGORITHM</small><b>O(n)</b><span>Linear search</span></div></div>
+        </div>
+
+        <div class="section-heading"><div><h3>Project snapshot</h3><p>Your baseline catalogue and current experiment status.</p></div><span class="pill"><i></i> Ready to explore</span></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Total products</span><span class="stat-icon blue">▦</span></div><strong id="stat-products">20</strong><small><b>20</b> records in starter fixture</small></article>
+          <article class="stat-card"><div class="stat-top"><span>In-stock laptops</span><span class="stat-icon green">✓</span></div><strong id="stat-stock">8</strong><small>Available for the sample query</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Baseline complexity</span><span class="stat-icon purple">⌁</span></div><strong>O(n)</strong><small>One pass through the catalogue</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Block size</span><span class="stat-icon amber">▤</span></div><strong>4 <small>records</small></strong><small>Configurable simulation setting</small></article>
+        </div>
+
+        <div class="content-grid">
+          <article class="panel focus-panel"><div class="panel-head"><div><h3>Session 01 learning path</h3><p>From correctness to computational cost.</p></div><span class="muted-label">50 MIN CLASS</span></div>
+            <div class="timeline">
+              <div class="timeline-item"><span class="time">05 min</span><div class="timeline-dot done"></div><div><b>Recall & project setup</b><small>Understand the marketplace search problem.</small></div><span class="check">✓</span></div>
+              <div class="timeline-item"><span class="time">15 min</span><div class="timeline-dot"></div><div><b>Concept & design</b><small>RAM, block transfers, PRAM and work–span.</small></div></div>
+              <div class="timeline-item"><span class="time">20 min</span><div class="timeline-dot"></div><div><b>Implementation activity</b><small>Run exact linear search and compare results.</small></div></div>
+              <div class="timeline-item"><span class="time">05 min</span><div class="timeline-dot"></div><div><b>Check results</b><small>Compare IDs with the correctness oracle.</small></div></div>
+              <div class="timeline-item"><span class="time">05 min</span><div class="timeline-dot"></div><div><b>Individual response</b><small>Explain assumptions and observed costs.</small></div></div>
+            </div>
+          </article>
+          <article class="panel query-panel"><div class="panel-head"><div><h3>Starter problem</h3><p>Marketplace search requirement</p></div><span class="query-badge">TASK 01</span></div>
+            <div class="query-code"><span class="code-label">USER REQUEST</span><p>Find all <b>in-stock laptops</b> priced below a given limit.</p><div class="query-condition"><span>Category</span><b>Laptop</b></div><div class="query-condition"><span>Availability</span><b class="green-text">In stock</b></div><div class="query-condition"><span>Maximum price</span><b>₹75,000</b></div></div>
+            <button class="text-btn" data-go="search">Run this query <span>→</span></button>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" id="page-catalogue">
+        <div class="page-intro"><div><h2>Product catalogue</h2><p>Inspect the 20-record starter fixture used by every experiment.</p></div><button class="secondary-btn" id="reset-data">↻ Reset fixture</button></div>
+        <div class="toolbar"><div class="search-input"><span>⌕</span><input id="catalogue-filter" placeholder="Search product, brand or category..." /></div><span class="result-count" id="catalogue-count">20 products</span></div>
+        <div class="panel table-panel"><table><thead><tr><th>PRODUCT</th><th>PRODUCT ID</th><th>CATEGORY</th><th>PRICE</th><th>STOCK</th><th>QUANTITY</th></tr></thead><tbody id="catalogue-body"></tbody></table></div>
+      </section>
+
+      <section class="page" id="page-search">
+        <div class="page-intro"><div><h2>Search lab</h2><p>Run an exact linear scan and verify it against an independent oracle.</p></div><span class="live-pill"><i></i> INTERACTIVE EXPERIMENT</span></div>
+        <div class="experiment-layout">
+          <div class="panel controls-panel"><div class="panel-head"><div><h3>Search configuration</h3><p>Define the marketplace request.</p></div><span class="step-number">01</span></div>
+            <label>PRODUCT CATEGORY</label><select id="category"><option value="Laptop">Laptop</option><option value="All">All categories</option><option value="Monitor">Monitor</option><option value="Phone">Phone</option></select>
+            <label>MAXIMUM PRICE <b id="price-label">₹75,000</b></label><input id="price-limit" type="range" min="20000" max="150000" step="5000" value="75000" />
+            <div class="range-labels"><span>₹20,000</span><span>₹1,50,000</span></div>
+            <label>AVAILABILITY</label><div class="segmented"><button class="segment active" data-stock="true">In stock only</button><button class="segment" data-stock="false">Any stock</button></div>
+            <div class="divider"></div><div class="config-note"><span>ⓘ</span><p>Search checks each record once until the end of the catalogue. The baseline does not use an index or sorting.</p></div>
+            <button class="primary-btn full" id="run-search">Run linear search <span>→</span></button>
+          </div>
+          <div class="results-column">
+            <div class="result-hero panel"><div><span class="muted-label">MATCHING PRODUCTS</span><div class="big-result" id="match-count">—</div><small id="match-subtitle">Run a search to see results</small></div><div class="result-ring"><div><b id="scan-percent">0%</b><small>SCANNED</small></div></div></div>
+            <div class="metrics-grid"><div class="metric panel"><span>Records examined</span><b id="metric-examined">—</b><small>RAM comparisons</small></div><div class="metric panel"><span>Simulated block reads</span><b id="metric-blocks">—</b><small>4 records per block</small></div><div class="metric panel"><span>Elapsed time</span><b id="metric-time">—</b><small>Local browser measurement</small></div></div>
+            <div class="panel table-panel result-table"><div class="panel-head"><div><h3>Search results</h3><p id="result-caption">Matching product records will appear here.</p></div><span class="oracle-status" id="oracle-status">ORACLE PENDING</span></div><table><thead><tr><th>PRODUCT</th><th>ID</th><th>PRICE</th><th>STOCK</th></tr></thead><tbody id="results-body"><tr><td colspan="4" class="empty">No search has been run yet.</td></tr></tbody></table></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="page-analytics">
+        <div class="page-intro"><div><h2>Real-time analytics</h2><p>Live summary of the current catalogue and the most recent search run.</p></div><span class="live-pill"><i></i> UPDATES ON RUN</span></div>
+        <div class="stats-grid analytics-stats">
+          <article class="stat-card"><div class="stat-top"><span>Catalogue size</span><span class="stat-icon blue">▦</span></div><strong id="a-total">20</strong><small>Current active records</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Available products</span><span class="stat-icon green">✓</span></div><strong id="a-available">14</strong><small>Quantity greater than zero</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Average price</span><span class="stat-icon purple">₹</span></div><strong id="a-average">₹—</strong><small>Across all categories</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Last search matches</span><span class="stat-icon amber">⌕</span></div><strong id="a-matches">—</strong><small>Most recent query result</small></article>
+        </div>
+        <div class="content-grid analytics-grid"><article class="panel"><div class="panel-head"><div><h3>Products by category</h3><p>Catalogue distribution</p></div></div><div id="category-chart" class="bar-chart"></div></article><article class="panel"><div class="panel-head"><div><h3>Stock health</h3><p>Availability across the catalogue</p></div></div><div class="stock-visual"><div class="donut" id="stock-donut"><div><b id="stock-rate">—</b><small>IN STOCK</small></div></div><div class="legend"><span><i class="legend-green"></i> Available <b id="stock-yes">—</b></span><span><i class="legend-grey"></i> Out of stock <b id="stock-no">—</b></span></div></div></article></div>
+        <div class="panel activity-panel"><div class="panel-head"><div><h3>Experiment activity</h3><p>Recent actions in this browser session.</p></div><span class="muted-label">SESSION LOG</span></div><div id="activity-list" class="activity-list"><div class="empty">No experiment activity yet. Run a search to create your first entry.</div></div></div>
+      </section>
+
+      <section class="page" id="page-models">
+        <div class="page-intro"><div><h2>Computational cost models</h2><p>Compare how the same linear scan is described by different models.</p></div><span class="pill"><i></i> BASELINE · O(n)</span></div>
+        <div class="model-grid">
+          <article class="panel model-card"><div class="model-icon blue">∑</div><h3>RAM model</h3><p>Counts basic operations such as record checks and comparisons. Each is treated as constant time.</p><div class="formula">T(n) = c × n</div><div class="model-foot"><span>Primary metric</span><b>Record checks</b></div></article>
+          <article class="panel model-card"><div class="model-icon purple">▤</div><h3>External-memory model</h3><p>Counts data blocks transferred between external storage and memory.</p><div class="formula">I/O(n) = ⌈n / B⌉</div><div class="model-foot"><span>Primary metric</span><b>Block reads</b></div></article>
+          <article class="panel model-card"><div class="model-icon green">⌗</div><h3>Cache-oblivious</h3><p>Studies memory locality without hard-coding a particular cache size or block parameter.</p><div class="formula">Locality-aware</div><div class="model-foot"><span>Primary metric</span><b>Memory transfers</b></div></article>
+          <article class="panel model-card"><div class="model-icon amber">⋈</div><h3>PRAM & work–span</h3><p>Separates total parallel work from the longest dependency path (span).</p><div class="formula">Tₚ ≥ max(W/P, S)</div><div class="model-foot"><span>Primary metrics</span><b>Work & span</b></div></article>
+        </div>
+        <div class="panel simulator"><div class="panel-head"><div><h3>Scale-up simulator</h3><p>Compare estimated costs at three catalogue sizes.</p></div><span class="muted-label">ILLUSTRATIVE MODEL</span></div><div class="sim-controls"><label>BLOCK CAPACITY (B)<input id="block-size" type="number" min="1" max="64" value="4"></label><label>PARALLEL WORKERS (P)<input id="workers" type="number" min="1" max="64" value="4"></label><button class="secondary-btn" id="update-sim">Update estimates</button></div><div class="table-panel"><table><thead><tr><th>INPUT SIZE</th><th>RAM CHECKS</th><th>BLOCK READS</th><th>PARALLEL WORK (W)</th><th>IDEAL SPAN (S)</th></tr></thead><tbody id="model-table"></tbody></table></div><p class="footnote">Assumptions: a full scan examines every record; one block contains B records; parallel partitioning is balanced and has no scheduling or communication overhead. These are analytical estimates, not measured hardware timings.</p></div>
+      </section>
+
+
+      <section class="page" id="page-module2">
+        <div class="page-intro"><div><h2>Advanced data structures lab</h2><p>Module 02 extends the same marketplace catalogue with indexed range queries, stock updates, version snapshots and full-text product search.</p></div><span class="live-pill"><i></i> MODULE 02 · INTERACTIVE</span></div>
+        <div class="stats-grid analytics-stats">
+          <article class="stat-card"><div class="stat-top"><span>Range data points</span><span class="stat-icon blue">▤</span></div><strong id="m2-size">20</strong><small>Product prices in catalogue order</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Range total</span><span class="stat-icon green">₹</span></div><strong id="m2-total">—</strong><small>Current price-array sum</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Saved versions</span><span class="stat-icon purple">◷</span></div><strong id="m2-versions">1</strong><small>Persistent snapshot history</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Search method</span><span class="stat-icon amber">⌕</span></div><strong style="font-size:18px">Suffix array</strong><small>Substring matching on product names</small></article>
+        </div>
+        <div class="content-grid">
+          <article class="panel">
+            <div class="panel-head"><div><h3>Range-query workbench</h3><p>Choose a data structure and run a range sum or point update.</p></div><span class="query-badge">TASK 02A</span></div>
+            <div class="sim-controls">
+              <label>DATA STRUCTURE<select id="ds-choice"><option value="segment">Segment tree + lazy propagation</option><option value="fenwick">Fenwick / Binary Indexed Tree</option><option value="sqrt">Square-root decomposition</option><option value="mo">Mo's offline algorithm (range queries)</option></select></label>
+              <label>START INDEX<input id="range-left" type="number" min="0" max="19" value="2"></label>
+              <label>END INDEX<input id="range-right" type="number" min="0" max="19" value="7"></label>
+            </div>
+            <div class="sim-controls">
+              <label>UPDATE VALUE (₹)<input id="range-value" type="number" value="1000"></label>
+              <button class="secondary-btn" id="range-query">Run range sum</button>
+              <button class="secondary-btn" id="range-update">Add to range</button>
+              <button class="secondary-btn" id="save-version">Save version</button>
+            </div>
+            <div class="query-code"><span class="code-label">CURRENT ARRAY · FIRST 20 PRODUCT PRICES</span><p id="m2-array" class="array-view"></p><div class="query-condition"><span>Operation result</span><b id="range-result">Choose an operation</b></div><div class="query-condition"><span>Estimated operation complexity</span><b id="range-complexity">Segment tree: O(log n)</b></div></div>
+            <p class="footnote">Indices are zero-based and inclusive. Range updates are simulated by this lab; the segment-tree option demonstrates lazy propagation semantics. Fenwick trees support prefix/range sums and point updates; they do not natively provide arbitrary range-add + range-sum without an extended two-tree design.</p>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><div><h3>Version history · path copying</h3><p>Save snapshots to model persistent data structures.</p></div><span class="query-badge">TASK 02B</span></div>
+            <div id="version-list" class="record-list"></div>
+            <div class="divider"></div>
+            <h3>Full-text product search</h3>
+            <p class="footnote">Search a substring inside product names using a suffix-array index and LCP concept.</p>
+            <div class="search-input" style="width:100%;margin:12px 0"><span>⌕</span><input id="suffix-query" placeholder="Try: book, Samsung, Nitro..." /></div>
+            <button class="secondary-btn" id="suffix-search">Search product names</button>
+            <div id="suffix-results" class="record-list" style="margin-top:10px"><div><span>Results</span><b>Enter a substring</b></div></div>
+          </article>
+        </div>
+        <div class="section-heading"><div><h3>Module 02 concept map</h3><p>Where each advanced structure fits in this marketplace project.</p></div><span class="pill"><i></i> THEORY + APPLICATION</span></div>
+        <div class="model-grid">
+          <article class="panel model-card"><div class="model-icon blue">▤</div><h3>Segment trees + lazy propagation</h3><p>Maintain price/stock aggregates over index ranges. Lazy tags defer range updates until a node is visited.</p><div class="formula">Build O(n) · Query O(log n)</div><div class="model-foot"><span>Application</span><b>Range price totals</b></div></article>
+          <article class="panel model-card"><div class="model-icon green">∑</div><h3>Fenwick / BIT</h3><p>Compact tree array for prefix sums and point updates, useful for frequent stock or sales totals.</p><div class="formula">Update / Query O(log n)</div><div class="model-foot"><span>Application</span><b>Running totals</b></div></article>
+          <article class="panel model-card"><div class="model-icon purple">◷</div><h3>Persistent structures</h3><p>Path-copying, fat-node and copy-on-write ideas preserve earlier catalogue states after edits.</p><div class="formula">New version per update</div><div class="model-foot"><span>Application</span><b>Price history</b></div></article>
+          <article class="panel model-card"><div class="model-icon amber">⌕</div><h3>Suffix arrays + LCP / DC3</h3><p>Index suffixes of product-name text for substring lookup. LCP accelerates comparisons; DC3 is a linear-time construction method.</p><div class="formula">Search ≈ O(m log n)</div><div class="model-foot"><span>Application</span><b>Full-text search</b></div></article>
+          <article class="panel model-card"><div class="model-icon blue">⇄</div><h3>Suffix automata</h3><p>Compact representation of all substrings of a text, supporting efficient substring-existence queries.</p><div class="formula">Build O(n)</div><div class="model-foot"><span>Application</span><b>Product-name lookup</b></div></article>
+          <article class="panel model-card"><div class="model-icon green">⌗</div><h3>Heavy-light decomposition</h3><p>Splits tree paths into logarithmically many chains, turning path queries into range queries.</p><div class="formula">Path query O(log² n)</div><div class="model-foot"><span>Application</span><b>Category hierarchy</b></div></article>
+          <article class="panel model-card"><div class="model-icon purple">⛓</div><h3>Link-cut trees</h3><p>Dynamic-tree structure for link, cut and path operations when relationships change over time.</p><div class="formula">Amortized O(log n)</div><div class="model-foot"><span>Application</span><b>Dynamic supplier network</b></div></article>
+          <article class="panel model-card"><div class="model-icon amber">▦</div><h3>Sqrt decomposition + Mo's</h3><p>Split arrays into blocks; Mo's algorithm reorders offline range queries to reduce pointer movement.</p><div class="formula">Block size ≈ √n</div><div class="model-foot"><span>Application</span><b>Batch sales analytics</b></div></article>
+        </div>
+        <div class="panel simulator">
+          <div class="panel-head"><div><h3>Module 02 implementation notes</h3><p>How the concepts extend the Module 01 baseline without replacing it.</p></div><span class="muted-label">DESIGN SCOPE</span></div>
+          <div class="record-list">
+            <div><span>Module 01 retained</span><b>Linear search, cost models, catalogue, analytics and reproducibility remain unchanged</b></div>
+            <div><span>Module 02 implemented demo</span><b>Range-sum/update simulator, saved array versions and suffix-array substring search</b></div>
+            <div><span>Conceptual coverage</span><b>DC3, suffix automata, HLD and link-cut trees explained with marketplace use cases</b></div>
+            <div><span>Offline query topic</span><b>Mo's algorithm shown in the range-workbench complexity and use-case mapping</b></div>
+          </div>
+        </div>
+      </section>
+
+
+      <section class="page" id="page-module3">
+        <div class="page-intro"><div><h2>Probabilistic data structures lab</h2><p>Approximate large-scale marketplace analytics with compact memory and explicit error bounds.</p></div><span class="live-pill"><i></i> MODULE 03 · INTERACTIVE</span></div>
+        <div class="stats-grid analytics-stats">
+          <article class="stat-card"><div class="stat-top"><span>Stream events</span><span class="stat-icon blue">⇢</span></div><strong id="m3-events">—</strong><small>Events in current fixture</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Estimated unique</span><span class="stat-icon green">⌗</span></div><strong id="m3-unique">—</strong><small>HyperLogLog estimate</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Bloom filter bits</span><span class="stat-icon purple">◉</span></div><strong id="m3-bits">—</strong><small>Counting Bloom filter</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Approx. p95 price</span><span class="stat-icon amber">％</span></div><strong id="m3-p95">—</strong><small>t-digest estimate · INR</small></article>
+        </div>
+        <div class="panel simulator m3-input-panel">
+          <div class="panel-head"><div><h3>Marketplace event stream</h3><p>One event per line. Edit the sample to test duplicates, campaign events and product activity.</p></div><span class="query-badge">INPUT FIXTURE</span></div>
+          <textarea id="m3-stream" class="m3-stream" spellcheck="false"></textarea>
+          <div class="sim-controls"><button class="primary-btn" id="m3-run">Process stream & run all estimators →</button><button class="secondary-btn" id="m3-reset">Restore Indian marketplace sample</button><span id="m3-status" class="save-status"></span></div>
+          <p class="footnote">Illustrative synthetic data inspired by Indian e-commerce, UPI payment events, ad impressions, clicks and regional campaigns. No live customer or payment data is used.</p>
+        </div>
+        <div class="content-grid analytics-grid m3-grid">
+          <article class="panel">
+            <div class="panel-head"><div><h3>Bloom filter · membership</h3><p>Fast duplicate screening before an expensive catalogue lookup.</p></div><span class="query-badge">TASK 03A</span></div>
+            <label class="textarea-label">CHECK PRODUCT / EVENT KEY</label><div class="search-input m3-search"><input id="m3-bloom-key" value="UPI:success" /><button class="secondary-btn" id="m3-bloom-check">Check</button></div>
+            <div class="m3-result" id="m3-bloom-result">Process the stream to build the filter.</div>
+            <div class="record-list" id="m3-bloom-metrics"></div>
+            <p class="footnote">A Bloom positive means “possibly present”; a negative means “definitely absent” (assuming no deletion/corruption). Counting Bloom uses counters for deletion. The scalable variant adds layers as capacity grows. Cuckoo filters store fingerprints and support deletion, but insertion can fail when buckets/kicks are exhausted.</p>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><div><h3>Count-Min sketch · event frequency</h3><p>Estimate how often a product, campaign or event appears.</p></div><span class="query-badge">TASK 03B</span></div>
+            <label class="textarea-label">KEY TO ESTIMATE</label><div class="search-input m3-search"><input id="m3-cms-key" value="UPI:success" /><button class="secondary-btn" id="m3-cms-check">Estimate</button></div>
+            <div class="m3-result" id="m3-cms-result">Process the stream to build the sketch.</div>
+            <div class="record-list" id="m3-cms-metrics"></div>
+            <p class="footnote">For width w and depth d, with suitable pairwise-independent hashes, estimate is an overestimate. With w = ⌈e/ε⌉ and d = ⌈ln(1/δ)⌉, error is at most εN with probability at least 1−δ.</p>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><div><h3>HyperLogLog · distinct count</h3><p>Estimate unique visitors, products or transaction keys in a stream.</p></div><span class="query-badge">TASK 03C</span></div>
+            <div class="m3-result" id="m3-hll-result">Run the stream to estimate cardinality.</div>
+            <div class="record-list" id="m3-hll-metrics"></div>
+            <p class="footnote">With m = 2ᵖ registers, relative standard error is approximately 1.04/√m. This demo uses p = 8 (256 registers), giving about 6.5% RSE; small-range correction is applied.</p>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><div><h3>t-digest · price percentiles</h3><p>Compact quantile summary for product prices and order values.</p></div><span class="query-badge">TASK 03D</span></div>
+            <div class="m3-result" id="m3-td-result">Run the stream to estimate percentiles.</div>
+            <div class="record-list" id="m3-td-metrics"></div>
+            <p class="footnote">t-digest clusters nearby values into weighted centroids. It is especially accurate near distribution tails; unlike a fixed histogram, it adapts centroid density. This implementation is an educational simplified centroid compressor.</p>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><div><h3>MinHash + LSH · set similarity</h3><p>Find similar product descriptions / baskets without comparing every pair.</p></div><span class="query-badge">TASK 03E</span></div>
+            <label class="textarea-label">QUERY PRODUCT / DESCRIPTION</label><div class="search-input m3-search"><input id="m3-minhash-query" value="Samsung Galaxy smartphone 5G" /><button class="secondary-btn" id="m3-minhash-run">Compare</button></div>
+            <div id="m3-minhash-result" class="record-list"></div>
+            <p class="footnote">MinHash estimates Jaccard similarity: P[minhash(A)=minhash(B)] = J(A,B). With k independent permutations, standard error is √(J(1−J)/k). LSH banding increases candidate recall for similar sets; it can miss pairs.</p>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><div><h3>SimHash · near-duplicate detection</h3><p>Detect highly similar product titles and repeated ad creatives.</p></div><span class="query-badge">TASK 03F</span></div>
+            <label class="textarea-label">TITLE TO MATCH</label><div class="search-input m3-search"><input id="m3-simhash-query" value="Samsung Galaxy A55 5G smartphone" /><button class="secondary-btn" id="m3-simhash-run">Find duplicates</button></div>
+            <div id="m3-simhash-result" class="record-list"></div>
+            <p class="footnote">SimHash maps weighted features to a compact fingerprint. Hamming distance approximates angular similarity; a small distance suggests a near duplicate, not guaranteed semantic equivalence.</p>
+          </article>
+        </div>
+        <div class="content-grid analytics-grid m3-grid">
+          <article class="panel">
+            <div class="panel-head"><div><h3>Top-k heavy hitters</h3><p>Compare Misra–Gries and Space-Saving summaries.</p></div><span class="query-badge">TASK 03G</span></div>
+            <div class="sim-controls"><label>TOP K<input id="m3-topk" type="number" min="1" max="10" value="5"></label><button class="secondary-btn" id="m3-heavy-run">Calculate top-k</button></div>
+            <div class="m3-heavy-columns"><div><b>Misra–Gries</b><div id="m3-mg-result" class="record-list"></div></div><div><b>Space-Saving</b><div id="m3-ss-result" class="record-list"></div></div></div>
+            <p class="footnote">Misra–Gries with k counters guarantees every item occurring more than N/(k+1) times is retained. Space-Saving tracks approximate counts with bounded counters; displayed counts are estimates.</p>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><div><h3>Error budget & design guide</h3><p>When is approximation acceptable?</p></div><span class="query-badge">DECISION GUIDE</span></div>
+            <div class="record-list">
+              <div><span>Bloom filter</span><b>False positives allowed; false negatives not allowed</b></div>
+              <div><span>HyperLogLog</span><b>Unique visitor dashboards; ~1.04/√m RSE</b></div>
+              <div><span>Count-Min</span><b>Overestimates; additive εN error with probability 1−δ</b></div>
+              <div><span>t-digest</span><b>Approximate p50/p95/p99; validate tail error on workload</b></div>
+              <div><span>MinHash</span><b>Similarity estimate; standard error ≈ √(J(1−J)/k)</b></div>
+              <div><span>SimHash</span><b>Hamming threshold is heuristic; evaluate precision/recall</b></div>
+              <div><span>Heavy hitters</span><b>Threshold guarantees; use exact counts for billing</b></div>
+            </div>
+          </article>
+        </div>
+        <div class="section-heading"><div><h3>Module 03 concept map</h3><p>Variants, guarantees and Indian large-scale analytics applications.</p></div><span class="pill"><i></i> THEORY + IMPLEMENTATION</span></div>
+        <div class="model-grid">
+          <article class="panel model-card"><div class="model-icon blue">◉</div><h3>Bloom filter family</h3><p>Standard Bloom membership; counting counters support deletion; scalable layers grow with data; cuckoo fingerprints support deletion and lookup.</p><div class="formula">p ≈ (1 − e⁻ᵏⁿ/ᵐ)ᵏ</div><div class="model-foot"><span>Use case</span><b>Duplicate screening</b></div></article>
+          <article class="panel model-card"><div class="model-icon green">⌗</div><h3>HyperLogLog</h3><p>Register-based cardinality estimation for distinct shoppers, products and campaign reach.</p><div class="formula">RSE ≈ 1.04 / √m</div><div class="model-foot"><span>Use case</span><b>Unique reach</b></div></article>
+          <article class="panel model-card"><div class="model-icon purple">≋</div><h3>Count-Min sketch</h3><p>Compact frequency estimates for ad impressions, UPI status events and click streams.</p><div class="formula">εN · probability 1−δ</div><div class="model-foot"><span>Use case</span><b>Event frequency</b></div></article>
+          <article class="panel model-card"><div class="model-icon amber">％</div><h3>t-digest</h3><p>Mergeable centroid summary for latency, order-value and delivery-time percentiles.</p><div class="formula">Quantile summary</div><div class="model-foot"><span>Use case</span><b>p95 delivery time</b></div></article>
+          <article class="panel model-card"><div class="model-icon blue">∩</div><h3>MinHash + LSH</h3><p>Estimate basket / description Jaccard similarity and retrieve likely similar candidates.</p><div class="formula">P[collision] = J(A,B)</div><div class="model-foot"><span>Use case</span><b>Similar baskets</b></div></article>
+          <article class="panel model-card"><div class="model-icon green">⌁</div><h3>SimHash</h3><p>Compact fingerprints and Hamming distance for near-duplicate titles and ad creatives.</p><div class="formula">Hamming distance</div><div class="model-foot"><span>Use case</span><b>Duplicate ads</b></div></article>
+          <article class="panel model-card"><div class="model-icon purple">⋮</div><h3>Misra–Gries</h3><p>At most k counters; items above N/(k+1) frequency threshold cannot be missed.</p><div class="formula">O(k) counters</div><div class="model-foot"><span>Use case</span><b>Popular products</b></div></article>
+          <article class="panel model-card"><div class="model-icon amber">↗</div><h3>Space-Saving</h3><p>Replace minimum counter to track frequent stream items with bounded summary memory.</p><div class="formula">O(k) counters</div><div class="model-foot"><span>Use case</span><b>Trending campaigns</b></div></article>
+        </div>
+        <div class="panel simulator">
+          <div class="panel-head"><div><h3>Indian context · scale-out architecture</h3><p>Where probabilistic structures fit in high-volume analytics pipelines.</p></div><span class="muted-label">ILLUSTRATIVE DESIGN</span></div>
+          <div class="record-list">
+            <div><span>Ad-tech</span><b>Bloom filters for seen-impression screening; Count-Min for campaign frequency; HLL for unique reach.</b></div>
+            <div><span>Commerce & discovery</span><b>MinHash/LSH for similar baskets; SimHash for duplicate listings; heavy hitters for trending SKUs.</b></div>
+            <div><span>Streaming operations</span><b>t-digest for p95/p99 delivery or payment latency; sketches for high-throughput event monitoring.</b></div>
+            <div><span>Safety boundary</span><b>Use exact ledgers for payments, refunds, inventory commitments and compliance. Approximate summaries are for analytics, not financial truth.</b></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="page-repro">
+        <div class="page-intro"><div><h2>Reproducibility</h2><p>Capture the fixture, query parameters and expected-versus-observed output.</p></div><button class="secondary-btn" id="export-report">↓ Export experiment JSON</button></div>
+        <div class="content-grid repro-grid"><article class="panel"><div class="panel-head"><div><h3>Experiment record</h3><p>Artifact: L01_T01</p></div><span class="query-badge">SESSION 01</span></div><div class="record-list"><div><span>Input fixture</span><b>starter-catalogue.json (20 records)</b></div><div><span>Algorithm</span><b>Exact linear search</b></div><div><span>Correctness oracle</span><b>Independent filter</b></div><div><span>Block capacity</span><b id="record-block">4 records</b></div><div><span>Last run</span><b id="record-run">Not executed</b></div><div><span>Oracle validation</span><b id="record-validation">Pending</b></div></div></article><article class="panel"><div class="panel-head"><div><h3>Individual explanation</h3><p>Write your own interpretation of the experiment.</p></div></div><label class="textarea-label">WHAT DID YOU OBSERVE?</label><textarea id="student-notes" placeholder="Example: The linear scan checked all 20 records. With a block capacity of 4, the full-scan estimate is 5 block reads..."></textarea><button class="secondary-btn" id="save-notes">Save explanation locally</button><span id="save-status" class="save-status"></span></article></div>
+        <article class="panel acceptance"><div class="panel-head"><div><h3>Acceptance checklist</h3><p>Evidence required for the session deliverable.</p></div><span class="muted-label">L01_T01</span></div><div class="checklist"><label><input type="checkbox" id="c1"> Input fixture contains 20 product records</label><label><input type="checkbox" id="c2"> Exact linear search implemented and executed</label><label><input type="checkbox" id="c3"> Returned IDs compared with the independent oracle</label><label><input type="checkbox" id="c4"> Operation counts and simulated block reads recorded</label><label><input type="checkbox" id="c5"> Cost-model assumptions explained individually</label></div><div class="progress-track"><div id="check-progress"></div></div><small id="check-count">0 of 5 completed</small></article>
+      </section>
+      <footer>MarketLens <span>·</span> Smart Marketplace Search & Real-Time Analytics <span>·</span> Modules 01 + 02 + 03</footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
